@@ -1,14 +1,35 @@
 @font-face {
   font-family: "Cera Pro";
-  src: url();
+  src: url(../fonts/CeraPro-Regular.woff2) format('woff2'),
+       url(../fonts/CeraPro-Regular.woff) format('woff'),
+       url(../fonts/CeraPro-Regular.ttf) format('TrueType'),
+       url(../fonts/CeraPro-Regular.eot) format('eot');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Cera Pro Bold";
+  src: url(../fonts/CeraPro-Bold.woff2) format('woff2'),
+       url(../fonts/CeraPro-Bold.woff) format('woff'),
+       url(../fonts/CeraPro-Bold.ttf) format('TrueType'),
+       url(../fonts/CeraPro-Bold.eot) format('eot');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Sans Serif";
+  src: url(../fonts/4388-font.ttf) format('TrueType'),
+       
 }
 
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background-color: rgb(64, 62, 60);
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    border: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
   }
   
  .formm {
@@ -149,4 +170,104 @@ body {
     width: 469px;
     height: 10px;
     background-color: #46A358;
+}
+
+.containerr {
+    padding: 30px 120px 52px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  border-bottom: 1px solid rgba(70, 163, 88, 0.50);
+}
+
+.list {
+  display: flex;
+  gap: 50px;
+}
+
+.list-item {
+  padding: 8px 0 25px;
+  border-bottom: 3px solid transparent;
+}
+
+.active {
+  border-color: #46A358;
+}
+
+.btn {
+  border-radius: 6px;
+  background-color: #46A358;
+  color: #fff;
+  padding: 7px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.main {
+  display: flex;
+    width: 1200px;
+    height: 450px;
+    justify-content: space-between;
+    width: 100%;
+    background: linear-gradient(98deg, rgba(245, 245, 245, 0.50) -23.46%, rgba(245, 245, 245, 0.50) 107.51%);
+}
+
+.description{
+  color: #727272;
+  font-family: "Cera Pro";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 171.429% */
+}
+
+.welcome-text{
+  display: inline-flex;
+  justify-content: start;
+  align-items: center;
+  color: #3D3D3D;
+  font-family: "Cera Pro";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 205.13;
+  line-height: 16px; /* 114.286% */
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.btn-shop{
+  border-radius: 6px;
+  background-color: #46A358;
+  color: #FFFFFF;
+  padding: 9px 27px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 37px;
+  font-family: "Sans Serif";
+  font-size: 13.33333px;
+}
+
+.main-conrainer{
+  display: flex;
+  justify-content: space-between;
+  min-width: 100%;
+}
+.itemtxt{
+  display: flex;
+  flex-direction: column;
+  padding: 68px 40px;
+  align-items: start;
+  gap: 7px;
+}
+.itemimg{
+  display: flex;
+}
+.itemimg1{
+  margin-left: 693px;
 }
